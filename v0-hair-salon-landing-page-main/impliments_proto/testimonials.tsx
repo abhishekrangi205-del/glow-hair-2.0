@@ -1,6 +1,6 @@
 const testimonials = [
   {
-    quote: "Changes Hair Studio has completely transformed my relationship with my hair. The attention to detail and personalized approach makes every visit feel like a retreat.",
+    quote: "Glow hair studio has completely transformed my relationship with my hair. The attention to detail and personalized approach makes every visit feel like a retreat.",
     author: "Charlotte M.",
     location: "Manhattan",
   },
